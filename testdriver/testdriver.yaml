@@ -1,0 +1,18 @@
+version: 6.0.27-canary.3bcd63c.0
+session: 68bb1fbce78afe8ebd9de9f3
+steps:
+  - prompt: click Okay to close the cookie banner at the bottom of the screen
+    commands:
+      - command: hover-text
+        text: Okay
+        description: blue Okay button at the bottom of the cookie banner
+        action: click
+  - prompt: Click Start Interactive Demo
+    commands:
+      - command: hover-text
+        text: Start Interactive Demo
+        description: >-
+          green Start Interactive Demo button on the left side of the main
+          content area
+        action: click
+  - prompt: proceed through the interactive demo until you see Continue Your Tour then assert there is an email input field on the screen
